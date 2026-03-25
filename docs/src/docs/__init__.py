@@ -1,2 +1,2 @@
 def hello() -> str:
-    return "Hello from docs!"
+    return "Hello from docs! HG"
